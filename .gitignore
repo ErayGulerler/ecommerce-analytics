@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+venv/
+.venv/
+env/
+
+.idea/
+.vscode/
+*.swp
+
+# data files - too big for git, download separately
+data/*.csv
+data/*.xlsx
+!data/sample_data.csv
+
+# streamlit
+.streamlit/secrets.toml
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+*.log
+.env
